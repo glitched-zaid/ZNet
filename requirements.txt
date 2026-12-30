@@ -1,0 +1,4 @@
+# Optional — NetMerge runs with Python 3 standard library alone.
+# Install these for a native desktop window (no browser) and richer per-adapter OS stats:
+psutil>=5.9.0
+pywebview>=5.0.0
